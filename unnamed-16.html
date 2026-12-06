@@ -1,0 +1,13 @@
+# ПАТЧ 1. Битые ссылки на три тура в index.html и catalog.html
+# (имена файлов переименованы в задаче 3, ссылки не обновлены — 16 вхождений)
+sed -i \
+  -e 's|tour-karelia-deti\.html|tour-karelia-kids.html|g' \
+  -e 's|tour-zima\.html|tour-winter.html|g' \
+  -e 's|tour-bolshoe-kolco\.html|tour-bigring.html|g' \
+  index.html catalog.html
+
+# Контроль: не должно остаться ни одного вхождения
+grep -rn 'tour-karelia-deti\|tour-zima\|tour-bolshoe-kolco' . || echo 'OK: старых имён нет'
+
+# ПАТЧ 2. Год в подвале всех страниц (даты заездов и политика — 2026)
+sed -i 's|© 2018–2025|© 2018–2026|g' *.html

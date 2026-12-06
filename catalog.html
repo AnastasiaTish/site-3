@@ -1,0 +1,470 @@
+<!-- catalog.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог туров по Карелии — 6 программ с ценами | Карельский маршрут</title>
+  <meta name="description" content="Шесть туров по Карелии из Санкт-Петербурга: Рускеала и Ладожские шхеры, Кижи и Кивач, Карелия с детьми, Валаам на метеоре, Зимняя Карелия, Большое кольцо. Фильтры по типу, длительности и дате, цены от 9 800 ₽.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="canonical" href="https://karelskiy-marshrut.ru/catalog.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Карельский маршрут",
+    "description": "Туристическая фирма из Санкт-Петербурга: экскурсионные, природные и короткие туры по Карелии.",
+    "url": "https://karelskiy-marshrut.ru/",
+    "foundingDate": "2018",
+    "telephone": "+7-812-123-45-67",
+    "email": "info@karelskiy-marshrut.ru",
+    "priceRange": "9800–52300 ₽",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Невский проспект, 44, офис 12",
+      "addressLocality": "Санкт-Петербург",
+      "postalCode": "191186",
+      "addressCountry": "RU"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">
+        <span class="logo__mark" aria-hidden="true">КМ</span>
+        <span class="logo__text">Карельский маршрут</span>
+      </a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle">
+      <label class="burger" for="nav-toggle">
+        <span class="burger__bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Открыть меню</span>
+      </label>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+          <li class="nav__dropdown">
+            <details>
+              <summary>Туры</summary>
+              <ul class="nav__sublist">
+                <li><a href="tour-ruskeala.html">Рускеала и Ладожские шхеры</a></li>
+                <li><a href="tour-kizhi.html">Кижи и Кивач</a></li>
+                <li><a href="tour-karelia-deti.html">Карелия с детьми</a></li>
+                <li><a href="tour-valaam.html">Валаам на метеоре</a></li>
+                <li><a href="tour-zima.html">Зимняя Карелия</a></li>
+                <li><a href="tour-bolshoe-kolco.html">Большое кольцо</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="about.html">О фирме</a></li>
+          <li><a href="how-to-get.html">Как добраться</a></li>
+          <li><a href="reviews.html">Отзывы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li><a href="privacy.html">Политика</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="site-header__phone" href="tel:+78121234567">+7 (812) 123-45-67</a>
+        <a class="btn btn--primary btn--sm" href="contacts.html">Оставить заявку</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li><span aria-current="page">Каталог туров</span></li>
+        </ol>
+      </nav>
+    </div>
+
+    <div class="page-head">
+      <div class="container">
+        <h1>Каталог туров по Карелии</h1>
+        <p class="page-head__lead">
+          Шесть программ из Санкт-Петербурга: от однодневной поездки на Валаам
+          до пятидневного кольца с Рускеалой и Кижами. Выберите тип, длительность
+          и дату — покажем подходящие варианты.
+        </p>
+      </div>
+    </div>
+
+    <section class="section" aria-labelledby="catalog-title">
+      <div class="container">
+
+        <h2 class="visually-hidden" id="catalog-title">Подбор тура</h2>
+
+        <form class="filters" id="catalog-filters" action="catalog.html" method="get">
+          <div class="filters__grid">
+            <fieldset class="filters__group">
+              <legend>Тип тура</legend>
+              <select id="filter-type" name="type">
+                <option value="all">Все типы</option>
+                <option value="excursion">Экскурсионный</option>
+                <option value="nature">Природный</option>
+                <option value="weekend">Выходного дня</option>
+              </select>
+            </fieldset>
+
+            <fieldset class="filters__group">
+              <legend>Длительность</legend>
+              <select id="filter-days" name="days">
+                <option value="all">Любая длительность</option>
+                <option value="1">1 день</option>
+                <option value="2">2 дня</option>
+                <option value="3">3 дня</option>
+                <option value="5">5 дней</option>
+              </select>
+            </fieldset>
+
+            <fieldset class="filters__group">
+              <legend>Дата поездки</legend>
+              <input type="date" id="filter-date" name="date">
+              <p class="filters__hint">Покажем туры с выездом не раньше этой даты</p>
+            </fieldset>
+
+            <div class="filters__actions">
+              <button class="btn btn--primary" type="submit">Показать туры</button>
+              <button class="btn btn--ghost" type="reset">Сбросить</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="catalog__toolbar">
+          <p class="catalog__count" id="catalog-count" role="status" aria-live="polite">
+            Найдено 6 туров из 6
+          </p>
+          <p class="catalog__note">Цены указаны за человека при двухместном размещении</p>
+        </div>
+
+        <div class="cards" id="catalog-list">
+
+          <article class="card" data-tour
+                   data-type="nature weekend" data-days="2"
+                   data-dates="2026-01-17,2026-02-14,2026-03-07,2026-05-02,2026-06-13,2026-07-11,2026-08-08,2026-09-12">
+            <a class="card__link" href="tour-ruskeala.html">
+              <div class="card__media">
+                <span style="display:block;width:100%;height:100%;overflow:hidden;"><svg viewBox="0 0 640 420" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Туристы у мраморного каньона в Рускеале" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="g5193c0t" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F3F4F6"/><stop offset="1" stop-color="#E7EBEF"/>
+</linearGradient></defs>
+<rect width="640" height="420" fill="url(#g5193c0t)"/>
+<circle cx="153.6" cy="126" r="54.6" fill="#D9C3AE" opacity="0.85"/>
+<path d="M0 420 L166.4 218.4 L307.2 327.6 L448 184.8 L640 352.8 L640 420 Z" fill="#7E9384" opacity="0.62"/>
+<path d="M0 361.2 L115.19999999999999 294 L256 352.8 L396.8 277.2 L537.6 344.4 L640 302.4 L640 420 L0 420 Z" fill="#1F2933" opacity="0.78"/>
+<g fill="#B4552A" opacity="0.9">
+<rect x="294.40000000000003" y="50.4" width="12.8" height="92.4" rx="2"/>
+<path d="M307.2 50.4 l89.60000000000001 25.2 l-89.60000000000001 25.2 Z"/>
+</g>
+</svg></span>
+                <span class="card__badge">2 дня</span>
+              </div>
+              <div class="card__body">
+                <ul class="tags" aria-label="Тип тура">
+                  <li class="tag">Природный</li>
+                  <li class="tag">Выходного дня</li>
+                </ul>
+                <h3 class="card__title">Рускеала и Ладожские шхеры</h3>
+                <p class="card__text">
+                  Мраморный каньон, катер по шхерам, ночёвка в Сортавале.
+                  Переезды короткие, много времени на воздухе.
+                </p>
+                <p class="card__dates">Ближайший выезд: <time data-nearest>—</time></p>
+                <p class="card__meta"><span class="card__price">от 18 500 ₽</span> за человека</p>
+                <p class="card__more">Программа по дням</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="card" data-tour
+                   data-type="excursion" data-days="3"
+                   data-dates="2026-05-15,2026-06-19,2026-07-17,2026-08-14,2026-09-11">
+            <a class="card__link" href="tour-kizhi.html">
+              <div class="card__media">
+                <span style="display:block;width:100%;height:100%;overflow:hidden;"><svg viewBox="0 0 640 420" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Пассажиры метеора на пути к острову Кижи" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gkyjufnt" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F3F4F6"/><stop offset="1" stop-color="#E7EBEF"/>
+</linearGradient></defs>
+<rect width="640" height="420" fill="url(#gkyjufnt)"/>
+<circle cx="153.6" cy="126" r="54.6" fill="#D9C3AE" opacity="0.85"/>
+<path d="M0 420 L166.4 218.4 L307.2 327.6 L448 184.8 L640 352.8 L640 420 Z" fill="#7E9384" opacity="0.62"/>
+<path d="M0 361.2 L115.19999999999999 294 L256 352.8 L396.8 277.2 L537.6 344.4 L640 302.4 L640 420 L0 420 Z" fill="#1F2933" opacity="0.78"/>
+<g fill="#B4552A" opacity="0.9">
+<rect x="294.40000000000003" y="50.4" width="12.8" height="92.4" rx="2"/>
+<path d="M307.2 50.4 l89.60000000000001 25.2 l-89.60000000000001 25.2 Z"/>
+</g>
+</svg></span>
+                <span class="card__badge">3 дня</span>
+              </div>
+              <div class="card__body">
+                <ul class="tags" aria-label="Тип тура">
+                  <li class="tag">Экскурсионный</li>
+                </ul>
+                <h3 class="card__title">Кижи и Кивач</h3>
+                <p class="card__text">
+                  Кижи на метеоре, водопад Кивач, прогулка по Петрозаводску.
+                  Программа для тех, кто хочет увидеть главное без спешки.
+                </p>
+                <p class="card__dates">Ближайший выезд: <time data-nearest>—</time></p>
+                <p class="card__meta"><span class="card__price">от 27 900 ₽</span> за человека</p>
+                <p class="card__more">Программа по дням</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="card" data-tour
+                   data-type="weekend" data-days="2"
+                   data-dates="2026-01-24,2026-03-21,2026-05-30,2026-06-27,2026-08-22,2026-10-03">
+            <a class="card__link" href="tour-karelia-deti.html">
+              <div class="card__media">
+                <span style="display:block;width:100%;height:100%;overflow:hidden;"><svg viewBox="0 0 640 420" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Дети на мастер-классе в карельской деревне" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gn28zm6t" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F3F4F6"/><stop offset="1" stop-color="#E7EBEF"/>
+</linearGradient></defs>
+<rect width="640" height="420" fill="url(#gn28zm6t)"/>
+<circle cx="153.6" cy="126" r="54.6" fill="#D9C3AE" opacity="0.85"/>
+<path d="M0 420 L166.4 218.4 L307.2 327.6 L448 184.8 L640 352.8 L640 420 Z" fill="#7E9384" opacity="0.62"/>
+<path d="M0 361.2 L115.19999999999999 294 L256 352.8 L396.8 277.2 L537.6 344.4 L640 302.4 L640 420 L0 420 Z" fill="#1F2933" opacity="0.78"/>
+<g fill="#B4552A" opacity="0.9">
+<rect x="294.40000000000003" y="50.4" width="12.8" height="92.4" rx="2"/>
+<path d="M307.2 50.4 l89.60000000000001 25.2 l-89.60000000000001 25.2 Z"/>
+</g>
+</svg></span>
+                <span class="card__badge">2 дня</span>
+              </div>
+              <div class="card__body">
+                <ul class="tags" aria-label="Тип тура">
+                  <li class="tag">Выходного дня</li>
+                </ul>
+                <h3 class="card__title">Карелия с детьми</h3>
+                <p class="card__text">
+                  Кивач, зоопарк, мастер-класс и короткие переезды.
+                  Подходит семьям с детьми 6–14 лет.
+                </p>
+                <p class="card__dates">Ближайший выезд: <time data-nearest>—</time></p>
+                <p class="card__meta"><span class="card__price">от 21 400 ₽</span> за человека</p>
+                <p class="card__more">Программа по дням</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="card" data-tour
+                   data-type="excursion" data-days="1"
+                   data-dates="2026-06-06,2026-06-20,2026-07-04,2026-07-18,2026-08-01,2026-08-15">
+            <a class="card__link" href="tour-valaam.html">
+              <div class="card__media">
+                <span style="display:block;width:100%;height:100%;overflow:hidden;"><svg viewBox="0 0 640 420" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Группа туристов на набережной Валаама" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="g523t7et" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F3F4F6"/><stop offset="1" stop-color="#E7EBEF"/>
+</linearGradient></defs>
+<rect width="640" height="420" fill="url(#g523t7et)"/>
+<circle cx="153.6" cy="126" r="54.6" fill="#D9C3AE" opacity="0.85"/>
+<path d="M0 420 L166.4 218.4 L307.2 327.6 L448 184.8 L640 352.8 L640 420 Z" fill="#7E9384" opacity="0.62"/>
+<path d="M0 361.2 L115.19999999999999 294 L256 352.8 L396.8 277.2 L537.6 344.4 L640 302.4 L640 420 L0 420 Z" fill="#1F2933" opacity="0.78"/>
+<g fill="#B4552A" opacity="0.9">
+<rect x="294.40000000000003" y="50.4" width="12.8" height="92.4" rx="2"/>
+<path d="M307.2 50.4 l89.60000000000001 25.2 l-89.60000000000001 25.2 Z"/>
+</g>
+</svg></span>
+                <span class="card__badge">1 день</span>
+              </div>
+              <div class="card__body">
+                <ul class="tags" aria-label="Тип тура">
+                  <li class="tag">Экскурсионный</li>
+                </ul>
+                <h3 class="card__title">Валаам на метеоре</h3>
+                <p class="card__text">
+                  Сортавала, Валаам, обед на острове — всё за один день.
+                  Возвращение в город вечером того же дня.
+                </p>
+                <p class="card__dates">Ближайший выезд: <time data-nearest>—</time></p>
+                <p class="card__meta"><span class="card__price">от 9 800 ₽</span> за человека</p>
+                <p class="card__more">Программа дня</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="card" data-tour
+                   data-type="nature weekend" data-days="3"
+                   data-dates="2026-01-09,2026-02-06,2026-02-20,2026-03-06,2026-12-11">
+            <a class="card__link" href="tour-zima.html">
+              <div class="card__media">
+                <span style="display:block;width:100%;height:100%;overflow:hidden;"><svg viewBox="0 0 640 420" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Группа на снегоходах на зимней лесной дороге в Карелии" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gfn6w0pt" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F3F4F6"/><stop offset="1" stop-color="#E7EBEF"/>
+</linearGradient></defs>
+<rect width="640" height="420" fill="url(#gfn6w0pt)"/>
+<circle cx="153.6" cy="126" r="54.6" fill="#D9C3AE" opacity="0.85"/>
+<path d="M0 420 L166.4 218.4 L307.2 327.6 L448 184.8 L640 352.8 L640 420 Z" fill="#7E9384" opacity="0.62"/>
+<path d="M0 361.2 L115.19999999999999 294 L256 352.8 L396.8 277.2 L537.6 344.4 L640 302.4 L640 420 L0 420 Z" fill="#1F2933" opacity="0.78"/>
+<g fill="#B4552A" opacity="0.9">
+<rect x="294.40000000000003" y="50.4" width="12.8" height="92.4" rx="2"/>
+<path d="M307.2 50.4 l89.60000000000001 25.2 l-89.60000000000001 25.2 Z"/>
+</g>
+</svg></span>
+                <span class="card__badge">3 дня</span>
+              </div>
+              <div class="card__body">
+                <ul class="tags" aria-label="Тип тура">
+                  <li class="tag">Природный</li>
+                  <li class="tag">Выходного дня</li>
+                </ul>
+                <h3 class="card__title">Зимняя Карелия</h3>
+                <p class="card__text">
+                  Снегоходы, зимние водопады и баня. Программа для тех,
+                  кто не боится мороза и хочет тишины.
+                </p>
+                <p class="card__dates">Ближайший выезд: <time data-nearest>—</time></p>
+                <p class="card__meta"><span class="card__price">от 34 600 ₽</span> за человека</p>
+                <p class="card__more">Программа по дням</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="card" data-tour
+                   data-type="excursion nature" data-days="5"
+                   data-dates="2026-06-01,2026-07-06,2026-08-03,2026-09-07">
+            <a class="card__link" href="tour-bolshoe-kolco.html">
+              <div class="card__media">
+                <span style="display:block;width:100%;height:100%;overflow:hidden;"><svg viewBox="0 0 640 420" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Панорама Ладожского озера с группой туристов на смотровой площадке" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gbmjd7nt" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F3F4F6"/><stop offset="1" stop-color="#E7EBEF"/>
+</linearGradient></defs>
+<rect width="640" height="420" fill="url(#gbmjd7nt)"/>
+<circle cx="153.6" cy="126" r="54.6" fill="#D9C3AE" opacity="0.85"/>
+<path d="M0 420 L166.4 218.4 L307.2 327.6 L448 184.8 L640 352.8 L640 420 Z" fill="#7E9384" opacity="0.62"/>
+<path d="M0 361.2 L115.19999999999999 294 L256 352.8 L396.8 277.2 L537.6 344.4 L640 302.4 L640 420 L0 420 Z" fill="#1F2933" opacity="0.78"/>
+<g fill="#B4552A" opacity="0.9">
+<rect x="294.40000000000003" y="50.4" width="12.8" height="92.4" rx="2"/>
+<path d="M307.2 50.4 l89.60000000000001 25.2 l-89.60000000000001 25.2 Z"/>
+</g>
+</svg></span>
+                <span class="card__badge">5 дней</span>
+              </div>
+              <div class="card__body">
+                <ul class="tags" aria-label="Тип тура">
+                  <li class="tag">Экскурсионный</li>
+                  <li class="tag">Природный</li>
+                </ul>
+                <h3 class="card__title">Большое кольцо</h3>
+                <p class="card__text">
+                  Рускеала, Кижи и Валаам в одной поездке. Пять дней
+                  без спешки, с двумя ночёвками в Сортавале.
+                </p>
+                <p class="card__dates">Ближайший выезд: <time data-nearest>—</time></p>
+                <p class="card__meta"><span class="card__price">от 52 300 ₽</span> за человека</p>
+                <p class="card__more">Программа по дням</p>
+              </div>
+            </a>
+          </article>
+
+        </div>
+
+        <div class="empty" id="catalog-empty" hidden>
+          <h2>По этим условиям туров нет</h2>
+          <p>
+            Попробуйте расширить диапазон дат или выбрать другую длительность.
+            Если нужна нестандартная программа — напишите нам, соберём маршрут под вас.
+          </p>
+          <p><a class="btn btn--primary" href="contacts.html">Написать нам</a></p>
+        </div>
+
+        <div class="cta-band">
+          <div>
+            <h2>Не нашли подходящие даты?</h2>
+            <p>Расскажите, когда вам удобно, — подберём выезд из свободных мест или соберём индивидуальную программу.</p>
+          </div>
+          <a class="btn btn--on-dark" href="contacts.html">Оставить заявку</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__col">
+        <a class="logo logo--footer" href="index.html">
+          <span class="logo__mark" aria-hidden="true">КМ</span>
+          <span class="logo__text">Карельский маршрут</span>
+        </a>
+        <p class="site-footer__text">
+          Туры по Карелии из Санкт-Петербурга с 2018 года.
+          Собственные гиды в Петрозаводске и Сортавале.
+        </p>
+        <address class="site-footer__address">
+          191186, Санкт-Петербург,<br>
+          Невский проспект, 44, офис 12<br>
+          <a href="tel:+78121234567">+7 (812) 123-45-67</a><br>
+          <a href="mailto:info@karelskiy-marshrut.ru">info@karelskiy-marshrut.ru</a>
+        </address>
+        <p class="site-footer__text">Пн–Пт 10:00–19:00, Сб по договорённости</p>
+      </div>
+
+      <nav class="site-footer__col" aria-label="Разделы сайта">
+        <h2 class="site-footer__title">Разделы</h2>
+        <ul class="site-footer__list">
+          <li><a href="catalog.html">Каталог туров</a></li>
+          <li><a href="about.html">О фирме</a></li>
+          <li><a href="how-to-get.html">Как добраться</a></li>
+          <li><a href="reviews.html">Отзывы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li><a href="privacy.html">Политика обработки данных</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__col">
+        <h2 class="site-footer__title">Туры</h2>
+        <ul class="site-footer__list">
+          <li><a href="tour-ruskeala.html">Рускеала и Ладожские шхеры</a></li>
+          <li><a href="tour-kizhi.html">Кижи и Кивач</a></li>
+          <li><a href="tour-karelia-deti.html">Карелия с детьми</a></li>
+          <li><a href="tour-valaam.html">Валаам на метеоре</a></li>
+          <li><a href="tour-zima.html">Зимняя Карелия</a></li>
+          <li><a href="tour-bolshoe-kolco.html">Большое кольцо</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container site-footer__bottom">
+      <p>© 2018–2025 ООО «Карельский маршрут». Все права защищены.</p>
+      <p><a href="privacy.html">Политика обработки персональных данных</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
+<!-- ПАТЧ 3. Доступный бургер. Заменить блок в шапке НА ВСЕХ 13 страницах. -->
+
+<!-- было:
+<input class="nav-toggle" type="checkbox" id="nav-toggle">
+<label class="burger" for="nav-toggle">
+  <span class="burger__bars" aria-hidden="true"></span>
+  <span class="visually-hidden">Открыть меню</span>
+</label>
+<nav class="nav" aria-label="Основная навигация">
+-->
+
+<!-- стало: -->
+<button class="burger" type="button" id="nav-toggle"
+        aria-expanded="false" aria-controls="site-nav">
+  <span class="burger__bars" aria-hidden="true"></span>
+  <span class="visually-hidden">Открыть меню</span>
+</button>
+
+<nav class="nav" id="site-nav" aria-label="Основная навигация">

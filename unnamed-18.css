@@ -1,0 +1,30 @@
+/* ПАТЧ 3 (продолжение). Правки в css/style.css, раздел 5 и раздел 13. */
+
+/* Удалить полностью: */
+/* .nav-toggle { ... } */
+/* .nav-toggle:checked ~ .burger ... */
+/* .nav-toggle:focus-visible ~ .burger { ... } */
+
+/* Бургер теперь <button> — сбрасываем кнопочные стили */
+.burger {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: var(--tap);
+  height: var(--tap);
+  margin-left: auto;
+  padding: 0;
+  background: transparent;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+/* Состояние открытия берётся из aria-expanded — один источник правды */
+#nav-toggle[aria-expanded="true"] .burger__bars { background: transparent; }
+#nav-toggle[aria-expanded="true"] .burger__bars::before { top: 0; transform: rotate(45deg); }
+#nav-toggle[aria-expanded="true"] .burger__bars::after { top: 0; transform: rotate(-45deg); }
+
+/* В разделе 13 заменить два селектора: */
+#nav-toggle[aria-expanded="true"] ~ .nav { display: block; }
+#nav-toggle[aria-expanded="true"] ~ .site-header__actions { display: flex; }
